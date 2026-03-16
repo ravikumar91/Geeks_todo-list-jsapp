@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javascript To Do App</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Section 1 -->
+<div class="input-container">
+    <h2>JavaScript To Do App</h2>
+    <section>
+        <input type="text" name="user-name" id="userName" placeholder="Enter user Name">
+        <button type="button" id="btnAdd">Add</button>
+    </section>
+</div>
+
+<!-- Section 2 -->
+<div class="table-section">
+
+<h2>User List</h2>
+
+<table>
+    <thead>
+        <tr>
+        <th>ID</th>
+        <th>User</th>
+        <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody id="display-records">
+    </tbody>
+</table>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
